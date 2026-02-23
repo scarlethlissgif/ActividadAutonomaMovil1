@@ -3,14 +3,14 @@ import { Text, TouchableOpacity } from 'react-native'
 import { stylesGlobal } from '../theme/appTheme'
 
 interface Props{
-    buttonText:string;
-    onPress: () => void;
+  buttonText: string
+  onPress: () => void
 }
 
-export const Button = ({buttonText, onPress}:Props) => {
+export const Button = (props: Props) => {
   return (
-    <TouchableOpacity style={stylesGlobal.button} onPress={onPress}>
-        <Text style={stylesGlobal.buttonText}>{buttonText}</Text>
+    <TouchableOpacity style={stylesGlobal.button} onPress={props.onPress}>
+      <Text style={stylesGlobal.buttonText}>{props.buttonText}</Text>
     </TouchableOpacity>
   )
 }

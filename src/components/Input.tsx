@@ -1,23 +1,26 @@
 import React from 'react'
-import { KeyboardTypeOptions, TextInput} from 'react-native';
-import { stylesGlobal } from '../theme/appTheme';
+import { KeyboardTypeOptions, TextInput } from 'react-native'
+import { stylesGlobal } from '../theme/appTheme'
 
-interface Props {
-    placeholder:string;
-    keyboardType:KeyboardTypeOptions;
-    handleChangeValue:(name:string, value:string)=>void;
-    name:string;
-
+interface Props{
+  placeholder: string
+  keyboardType: KeyboardTypeOptions
+  handleChangeValue: (name: string, value: string) => void
+  name: string
 }
 
-export const Input = ({placeholder,keyboardType,handleChangeValue,name}:Props) => {
+export const Input = (props: Props) => {
+
+  const cambiarTexto = (value: string) => {
+    props.handleChangeValue(props.name, value)
+  }
+
   return (
-    <TextInput 
-      placeholder={placeholder} 
-      keyboardType={keyboardType}
-      onChangeText={(value)=>handleChangeValue(name,value)}
+    <TextInput
+      placeholder={props.placeholder}
+      keyboardType={props.keyboardType}
+      onChangeText={cambiarTexto}
       style={stylesGlobal.input}
     />
-
   )
 }

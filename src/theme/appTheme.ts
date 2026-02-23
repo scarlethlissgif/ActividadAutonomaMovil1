@@ -1,108 +1,109 @@
 import { StyleSheet } from 'react-native';
 
-
 export const stylesGlobal = StyleSheet.create({
-    contenedor: {
-    flex: 1,
-   backgroundColor: '#0c1727',
-   justifyContent: 'center',
-   alignItems: 'center',
-   borderRadius:10
-    
 
-   
-  },
-   imagen: {
-    width: 500,
-    height: 300,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: 40,
-    borderRadius: 20,
-    shadowColor:'#941212',
-    borderWidth: 4,
-    borderColor: '#FFFFFF',
-    elevation: 10,
- 
-  },
-    boton: {
-    backgroundColor: '#18383f',
-    borderRadius: 10,
-    alignItems: 'center',
-    justifyContent: 'center',
-    flexDirection: 'row',
-    paddingVertical: 10,
-    paddingHorizontal: 18,
-    borderWidth: 3,
-    borderColor: '#ffffff',
-  },
-  text:{
+  text: {
     fontSize: 30,
-    color: '#e1dcd8',
-    fontWeight: '900',
-    marginBottom:30,
-    justifyContent:'center',
-    textAlign:'center'
+    color: '#b83280',
+    fontWeight: '700',
+    textAlign: 'center',
+    marginBottom: 25
   },
-   textButton:{
-    fontSize: 20,
-    color: '#9c9090',
-    fontWeight: '900',
-    justifyContent:'center',
-    textAlign:'center',
-    marginHorizontal:10
-  },
-  containerBody:{
-    backgroundColor: '#11242f',
-    padding: 20,
+
+  contenedor: {
+    flex: 1,
+    backgroundColor: '#ffeaf4',
     alignItems: 'center',
-    width: '100%',
-    height: '100%',
-    borderRadius:10
+    justifyContent: 'center',
+    borderRadius: 12
   },
-  button: {
-    backgroundColor: '#a20a0a',
-    paddingVertical: 15,
-    paddingHorizontal: 30,
-    borderRadius: 10,
-    marginTop: 20,
-    width: '80%',
-    alignItems: 'center',
-  },
-  buttonText:{
-    textAlign:'center',
+
+  buttonText: {
     fontSize: 18,
-    color:'#ffffff',
+    color: '#ffffff',
     fontWeight: 'bold',
+    textAlign: 'center'
   },
-  input: {
-    borderWidth: 1,
-    borderColor: '#e1dad8',
-    borderRadius: 5,
-    padding: 10,
-    marginVertical: 10,
-    width: '80%',
-    backgroundColor: '#535050',
-    color: '#e1dcd8',
-    fontSize: 16,
+
+  imagen: {
+    width: 280,
+    height: 280,
+    borderRadius: 25,
+    marginBottom: 30,
+    borderWidth: 2,
+    borderColor: '#ff6fb5',
+    shadowColor: '#ff6fb5',
+    shadowOffset: { width: 0, height: 5 },
+    shadowOpacity: 0.35,
+    shadowRadius: 8,
+    elevation: 8,
   },
-  title: {
-    fontSize: 28,
-    color: '#acb4ac',
-    fontWeight: 'bold',
-    textAlign: 'center',
-    marginTop: 30,
+
+  boton: {
+    backgroundColor: '#ff6fb5',
+    paddingVertical: 12,
+    paddingHorizontal: 22,
+    borderRadius: 22,
+    borderWidth: 2,
+    borderColor: '#fff',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center'
   },
-  welcomeText: {
-    fontSize: 24,
-    color: '#e1dcd8',
-    textAlign: 'center',
-    marginBottom: 20,
-    marginTop:20,
-  
-  },
+
   inputContainer: {
     width: '100%',
-    alignItems: 'center',
+    alignItems: 'center'
   },
-})
+
+  containerBody: {
+    width: '100%',
+    height: '100%',
+    padding: 20,
+    alignItems: 'center',
+    backgroundColor: '#ffd9ec',
+    borderRadius: 18
+  },
+
+  input: {
+    width: '80%',
+    padding: 10,
+    borderRadius: 12,
+    borderWidth: 2,
+    borderColor: '#ff6fb5',
+    backgroundColor: '#ffffff',
+    marginVertical: 10,
+    fontSize: 16,
+    color: '#333'
+  },
+
+  button: {
+    width: '80%',
+    paddingVertical: 14,
+    borderRadius: 22,
+    alignItems: 'center',
+    marginTop: 20,
+    backgroundColor: '#ff6fb5',
+    shadowColor: '#ff6fb5',
+    shadowOpacity: 0.4,
+    shadowRadius: 7,
+    elevation: 6,
+  },
+
+  title: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#ad1457',
+    textAlign: 'center',
+    marginTop: 25
+  },
+
+  welcomeText: {
+    fontSize: 20,
+    color: '#c2185b',
+    textAlign: 'center',
+    marginTop: 15,
+    marginBottom: 15
+  },
+
+});
